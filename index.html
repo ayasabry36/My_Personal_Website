@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aya Sabry Abd El Maboad Tolba — Portfolio</title>
+
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 (icons) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <a class="logo" href="#home">Aya Sabry</a>
+
+    <!-- mobile toggle -->
+    <input type="checkbox" id="navToggle" class="nav-toggle">
+    <label for="navToggle" class="hamburger"><span></span></label>
+
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#Experience & Skills">Trainings  & Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <img src="assets/profile.jpg" alt="Aya Sabry Abd El Maboad Tolba" class="profile" />
+
+    <h1>Hi, I'm Aya!</h1>
+    <p class="subtitle">AI & Machine Learning Engineer<br><i>Turning ideas into intelligent solutions</i></p>
+    <div class="hero-btns">
+      <a href="assets/Reseme-Aya-Sabry.pdf" class="btn primary" download>
+        <i class="fas fa-download"></i> Download CV
+      </a>
+      <a href="#portfolio" class="btn outline">View My Work</a>
+    </div>
+
+    <a href="#about" class="scroll-arrow" aria-label="Scroll to About">
+      <span></span>
+    </a>
+  </section>
+
+  <!-- About Me Section -->
+  <section id="about" class="about fade">
+    <h2>About Me</h2>
+    <p>
+      During my university years, I was introduced to a real-world problem that required more than just traditional coding , it needed AI. This challenge became the turning point of my journey into Machine Learning.<br><br>
+      As part of my graduation project, I worked on building the AI core of a <b>Lost & Found application</b>, where I designed a multi-stage system that understands both images and text to match lost items effectively. The challenge wasn’t just building a model, but breaking down an ambiguous problem and deciding how different AI components could work together to produce reliable results. Through this project, I gained hands-on experience with Computer Vision, image segmentation, and multi-modal AI models, and learned how to turn research ideas into a working solution.<br><br>
+      After that experience, AI became the area I chose to grow in, not just study. I continued developing my skills in Machine Learning and Computer Vision, focusing on using AI to solve practical problems and create meaningful, real-world impact.<br><br>
+      Today, I’m driven by curiosity, continuous learning, and the desire to build intelligent systems that actually make a difference.<br><br>
+    </p>
+
+    <div class="facts">
+      <article>
+        <i class="fas fa-graduation-cap"></i>
+        <div>
+          <h4>Education</h4>
+          <p>B.Sc. Computer Science<br> IT Department <br>Assiut University (2021-2025)</p>
+        </div>
+      </article>
+      <article>
+        <i class="fas fa-brain"></i>
+        <div>
+          <h4>Focus</h4>
+          <p>Ai & Machine Learning </p>
+        </div>
+      </article>
+      <article>
+        <i class="fas fa-map-marker-alt"></i>
+        <div>
+          <h4>Location</h4>
+          <p>Egypt<br>Open for Remote Work</p>
+        </div>
+    </div>
+  </section>
+
+  <section id="services" class="portfolio fade" style="background: var(--bg-section);">
+    <h2>What I Offer</h2>
+    <div class="skills-grid" style="max-width: 1000px; margin: 0 auto;">
+        <div class="skill-category">
+            <i class="fas fa-robot"></i>
+            <h4>Machine Learning Projects</h4>
+            <p style="font-size: 0.9rem; color: var(--text-light);">Predictive modeling, data analysis, and custom algorithm development.</p>
+        </div>
+        <div class="skill-category">
+            <i class="fas fa-eye"></i>
+            <h4>Computer Vision</h4>
+            <p style="font-size: 0.9rem; color: var(--text-light);">Object detection, image recognition, and segmentation systems.</p>
+        </div>
+        <div class="skill-category">
+            <i class="fas fa-language"></i>
+            <h4>NLP & Multi-modal AI</h4>
+            <p style="font-size: 0.9rem; color: var(--text-light);">Text analysis, embeddings, and text-image matching pipelines.</p>
+        </div>
+        <div class="skill-category">
+            <i class="fas fa-microchip"></i>
+            <h4>Generative AI & LLMs</h4>
+            <p style="font-size: 0.9rem; color: var(--text-light);">Prompt engineering and building LLM-based applications.</p>
+        </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio fade">
+    <h2>My Work</h2>
+
+    <div class="grid">
+      <!-- Project 1 -->
+      <figure class="card">
+        <img src="assets/project1.jpg" alt="Lost & Found AI Core" />
+        <figcaption>
+          <h3>Lost & Found AI Corem</h3>
+          <p>Multi-modal system matching images and text with 85% accuracy using Grounding DINO & CLIP.</p>
+          <div class="links">
+            <a href="#" aria-label="View Live"><i class="fas fa-external-link-alt"></i></a>
+            <a href="https://github.com/ayasabry36/Lost_and_Found_App_GP" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <!-- Project 2 -->
+      <figure class="card">
+        <img src="assets/project2.jpg" alt="Healthcare Prediction App" />
+        <figcaption>
+          <h3>Healthcare Prediction App</h3>
+          <p>Medical insight app analyzing patient data to assess heart disease risk.</p>
+          <div class="links">
+            <a href="#" aria-label="View Live"><i class="fas fa-external-link-alt"></i></a>
+            <a href="https://github.com/ayasabry36/Heart-Disease-Prediction-App" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <!-- Project 3 -->
+      <figure class="card">
+        <img src="assets/project3.jpg" alt="Face Auth System" />
+        <figcaption>
+          <h3>Face Auth System</h3>
+          <p>Real-time secure login system using FaceNet embeddings and OpenCV.</p>
+          <div class="links">
+            <a href="#" aria-label="View Live"><i class="fas fa-external-link-alt"></i></a>
+            <a href="https://github.com/ayasabry36/Face_Recognition_Login_System" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </figcaption>
+      </figure>
+
+      <!-- Project 4 -->
+      <figure class="card">
+        <img src="assets/project4.jpg" alt="Exoplanet State Prediction" />
+        <figcaption>
+          <h3>Exoplanet State Prediction</h3>
+          <p>Award-winning AI model developed for NASA Space Apps to predict exoplanet states.</p>
+          <div class="links">
+            <a href="#" aria-label="View Live"><i class="fas fa-external-link-alt"></i></a>
+            <a href="https://github.com/ayasabry36/Exoplanet-NasaSpaceApps-2025" aria-label="GitHub"><i class="fab fa-github"></i></a>
+          </div>
+        </figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- CV Section -->
+  <section id="Experience & Skills" class="cv fade">
+    <h2>Experience & Skills</h2>
+    
+    <div class="cv-content">
+      <div class="skills-section">
+        <h3>Technical Skills</h3>
+        <div class="skills-grid">
+          <div class="skill-category">
+            <i class="fas fa-code"></i>
+            <h4>Languages</h4>
+            <ul>
+              <li>Python (Expert)</li>
+              <li>C++ & C#</li>
+              <li>Java & Go</li>
+              <li>SQL / MongoDB</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <i class="fas fa-brain"></i>
+            <h4>AI & ML</h4>
+            <ul>
+              <li>Deep Learning (CNN/RNN)</li>
+              <li>Transformers & LLMs</li>
+              <li>Scikit-learn</li>
+              <li>PyTorch & TensorFlow</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <i class="fas fa-camera"></i>
+            <h4>Computer Vision</h4>
+            <ul>
+              <li>Object Detection (YOLO/DINO)</li>
+              <li>Segmentation (SAM)</li>
+              <li>FaceNet & MTCNN</li>
+              <li>OpenCV</li>
+            </ul>
+          </div>
+          <div class="skill-category">
+            <i class="fas fa-tools"></i>
+            <h4>Tools & Deployment</h4>
+            <ul>
+              <li>Pandas & NumPy</li>
+              <li>Streamlit</li>
+              <li>Git & GitHub</li>
+              <li>Prompt Engineering</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="timeline-section">
+        <h3>Trainings & Cources</h3>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-date"> Oct 2025 - Nov 2025</div>
+              <h4>Generative AI Training</h4>
+              <p class="company">ITI & NVIDIA</p>
+              <p>Developed skills in Generative AI using NVIDIA technologies, focusing on AI models, workflows, and real-world applications.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Nov 2025 - Present</div>
+              <h4>AI & ML Training</h4>
+              <p class="company">DEPI (Digital Egypt Pioneers Initiative)</p>
+              <p>AI & ML Training</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Sep 2025 - Nov 2025</div>
+              <h4>AI & ML Summer Training</h4>
+              <p class="company">Sprints</p>
+              <p>AI & ML Summer Training.</p>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="timeline-content">
+              <div class="timeline-date">Sep 2024 - Oct 2025</div>
+              <h4>ML Fundamentals</h4>
+              <p class="company">IEEE FCIH</p>
+              <p>Completed a course covering Machine Learning basics, including key algorithms, data preprocessing, and model evaluation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="achievements-section fade">
+      <h2>Achievements & Competitions</h2>
+      <div class="achievements-grid">
+        <div class="achievement-item">
+          <i class="fas fa-trophy"></i>
+          <h4>NASA Space Apps Challenge 2024</h4>
+          <p>5th place locally, nominated globally<br> contributed to building an interactive AI-based planetary visualization system.</p>
+        </div>
+        <div class="achievement-item">
+          <i class="fas fa-star"></i>
+          <h4>ICPC Qualification Competition</h4>
+          <p>Participated and trained in algorithmic problem-solving, improving advanced programming and algorithmic thinking.</p>
+        </div>
+        <div class="achievement-item">
+          <i class="fas fa-medal"></i>
+          <h4>Ready For Tomorrow – Project 7aba </h4>
+          <p>Raised 50,000 EGP for a tech-driven social impact project</p>
+        </div>
+        <div class="achievement-item">
+          <i class="fas fa-rocket"></i>
+          <h4>NASA Space Apps Obour 2025</h4>
+          <p>Local Impact Award<br>Exoplanet Project developing an AI model to predict exoplanet states.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="achievements-section fade">
+      <h2>Testimonials</h2>
+      <div class="achievements-grid">
+        <div class="achievement-item">
+          <i class="fas fa-quote-left"></i>
+          <h4>Project Supervisor</h4>
+          <p>"Aya demonstrated exceptional skills in AI and Machine Learning during her graduation project, delivering a robust multi-modal system for Lost & Found application."</p>
+        </div>
+        <div class="achievement-item">
+          <i class="fas fa-quote-left"></i>
+          <h4>NASA Space Apps Mentor</h4>
+          <p>"Her work on the Exoplanet State Prediction project was highly innovative and technically sound, showing strong problem-solving abilities."</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact fade">
+    <h2>Get in Touch</h2>
+
+    <div class="contact-content">
+      <div class="contact-info">
+        <h3>Let's collaborate!</h3>
+        <p>I’m always excited to take on new AI & Machine Learning challenges. Whether it’s developing predictive models, computer vision systems, or multi-modal AI pipelines, feel free to reach out!</p>
+        
+        <div class="contact-details">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <div class="contact-text">
+              <span class="contact-label">Email</span>
+              <span class="contact-value">ayaasaprey123@gmail.com</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <div class="contact-text">
+              <span class="contact-label">Phone</span>
+              <span class="contact-value">+201554221022</span>
+            </div>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <div class="contact-text">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Meet Gamer, El Dakahlia, Egypt</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <form action="mailto:ayaasaprey123@gmail.com" method="post" enctype="text/plain">
+        <div class="form-group">
+          <input type="text" name="name" placeholder="Full Name" required />
+          <span class="form-line"></span>
+        </div>
+        <div class="form-group">
+          <input type="email" name="email" placeholder="Email Address" required />
+          <span class="form-line"></span>
+        </div>
+        <div class="form-group">
+          <textarea name="message" placeholder="Your Message" required rows="5"></textarea>
+          <span class="form-line"></span>
+        </div>
+        <button class="btn primary large" type="submit">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Social Media Section -->
+  <section class="social fade">
+    <h2>Connect With Me</h2>
+
+    <div class="icons">
+      <a href="https://www.linkedin.com/in/aya-sabry-🇵🇵-a13359243" target="_blank" aria-label="LinkedIn" class="linkedin">
+        <i class="fab fa-linkedin-in"></i>
+        <span>LinkedIn</span>
+      </a>
+      <a href="https://github.com/ayasabry36" target="_blank" aria-label="GitHub" class="github">
+        <i class="fab fa-github"></i>
+        <span>GitHub</span>
+      </a>
+      <a href="https://codeforces.com/profile/Aash_S" target="_blank" aria-label="Codeforces" class="codeforces">
+        <i class="fas fa-code"></i>
+        <span>Codeforces</span>
+      </a>
+      <a href="https://drive.google.com/drive/folders/1gVbXSg7d-sffiDLsNyRriw_s6ZzdMZFs" target="_blank" aria-label="Portfolio Drive" class="drive">
+        <i class="fab fa-google-drive"></i>
+        <span>Certificates</span>
+      </a>
+    </div>
+
+  </section>
+
+
+
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2025 Aya Sabry Abd El Maboad Tolba — All rights reserved</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back-to-top + Dark mode toggles -->
+  <button id="toTop" class="to-top" aria-label="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+  <button id="theme" class="theme" aria-label="Toggle dark mode">
+    <i class="fas fa-moon"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
